@@ -1,0 +1,8 @@
+# Cl� d'acc�s TMDB � ne jamais versionner
+config.js
+Liste série et films.txt
+
+# OS
+.DS_Store
+Thumbs.db
+

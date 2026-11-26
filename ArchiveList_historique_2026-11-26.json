@@ -1,0 +1,1007 @@
+[
+  {
+    "id": "r5zou4wl",
+    "filename": "ArchiveList_2026-11-25.pdf",
+    "date": "2026-11-25T15:08:47.574Z",
+    "count": 29,
+    "series": 7,
+    "films": 22,
+    "items": [
+      {
+        "type": "serie",
+        "title": "Below",
+        "year": "2026",
+        "seasons": "Mini-série",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/fG6ODXfXVJbIrFxzQv9BhnTomPc.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "chair de poule",
+        "year": "1995",
+        "seasons": "1 saison",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8qFT3SEQo14hV1AyCcmQMnrAqzh.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Cobra Kai",
+        "year": "2018",
+        "seasons": "Intégrale",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/kc4vdl5l2sjzJJRjIg8KUpU320c.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "The final problem",
+        "year": "2026",
+        "seasons": "Mini-série",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/944n6xbLP6UyEAJLYvRdBOtsbMe.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "The Mandalorian",
+        "year": "2019",
+        "seasons": "Intégrale",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/s8lHYTNYM919rDFvMs33tOeMbYf.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Twisted Metal",
+        "year": "2023",
+        "seasons": "Intégrale",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/zMwMClR9y7RBeVWMEmNn8LwUJHz.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Mercredi",
+        "year": "2022",
+        "seasons": "3 saisons",
+        "posterUrl": "https://image.tmdb.org/t/p/w500/1UzED7WZJgzEIeVz1xiuZ1529nb.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Au poste",
+        "year": "2018",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/77yP5fJpODFrQ1WIK23sscz70Ur.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Chair de poule",
+        "year": "2015",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/mnlvnCoNVnb7aXvfqqZWwBEt2uK.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Downton Abbey II : Une nouvelle ère",
+        "year": "2022",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/teYMogDstTHWoKwCpiEC79Rz8tM.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Downton Abbey III : Le Grand Final",
+        "year": "2025",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/AdOSEyOEsONZbxFZCA5yKmtn8Ct.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Gretel & Hansel",
+        "year": "2020",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/mBBBXseq4k4dI63k06XIrsc02j8.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Fantomas",
+        "year": "1964",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/59I8CjwhPvYOhTlQDMRxVKdafw2.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Jo",
+        "year": "1971",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/oO916dKqqKIWcQjUnbWjEcLF47Y.jpg"
+      },
+      {
+        "type": "film",
+        "title": "L'Aile ou la Cuisse",
+        "year": "1976",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/bPiy54eS2243YKp6l5u73UOL226.jpg"
+      },
+      {
+        "type": "film",
+        "title": "L'avare",
+        "year": "1980",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/mwL2uf15AxzGaLAh91ZUS04weoK.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le magnifique",
+        "year": "1978",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/wDeIF1yKI8KvgqCNV6zHdY1cyyI.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le reveil de la momie",
+        "year": "2026",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/f77yGBGOjainowvlGHU70CCQrjV.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le gendarme à new York",
+        "year": "1965",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/1p0OftpJ4Bdk5TCkxaZ37XQjGH9.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le gendarme en balade",
+        "year": "1970",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8vyd7FSnU1LOb1CpLI20KnZZjJX.jpg"
+      },
+      {
+        "type": "film",
+        "title": "LE grand restaurant",
+        "year": "1966",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/gTr2HfSlRpKf4KtJYyIQwNLADGm.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Marie stuart reine d'ecosse",
+        "year": "2018",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/fhrMkNhPZLlggWwWaOtj7awUI9k.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Oscar",
+        "year": "1967",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/imsP4Vl1UpsLf27DPxX1atIubBB.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Retour à Silent Hill",
+        "year": "2026",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/A0eYqBMVdcM6RLpDpLZuKMLpdKS.jpg"
+      },
+      {
+        "type": "film",
+        "title": "La première Purge",
+        "year": "2018",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/er8aMOEndXZ9MoPmVRHeZ63wPPb.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Stéphanie",
+        "year": "2017",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8H4zWxkF2GgWgIyfcrBnrVYYK7G.jpg"
+      },
+      {
+        "type": "film",
+        "title": "The man from nowhere",
+        "year": "2010",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/i95qDOJMd4L8sijH5gDyEbIK5bI.jpg"
+      },
+      {
+        "type": "film",
+        "title": "VHS 85",
+        "year": "2023",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/aM3wnZTKEuPLDwxuMWcHDibOkiw.jpg"
+      },
+      {
+        "type": "film",
+        "title": "The Whistle",
+        "year": "2025",
+        "seasons": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/sa5fwAkD7wJyjHjQKQbT4TYYGhc.jpg"
+      }
+    ]
+  },
+  {
+    "id": "abrvcfbi",
+    "filename": "ArchiveList_2026-11-25.pdf",
+    "date": "2026-11-25T15:17:25.480Z",
+    "count": 7,
+    "series": 7,
+    "films": 0,
+    "items": [
+      {
+        "type": "serie",
+        "title": "Below",
+        "year": "2026",
+        "seasons": "Mini-série",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/fG6ODXfXVJbIrFxzQv9BhnTomPc.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "chair de poule",
+        "year": "1995",
+        "seasons": "1 saison",
+        "badge": 1,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8qFT3SEQo14hV1AyCcmQMnrAqzh.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Cobra Kai",
+        "year": "2018",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/kc4vdl5l2sjzJJRjIg8KUpU320c.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "The final problem",
+        "year": "2026",
+        "seasons": "Mini-série",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/944n6xbLP6UyEAJLYvRdBOtsbMe.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "The Mandalorian",
+        "year": "2019",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/s8lHYTNYM919rDFvMs33tOeMbYf.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Twisted Metal",
+        "year": "2023",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/zMwMClR9y7RBeVWMEmNn8LwUJHz.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Mercredi",
+        "year": "2022",
+        "seasons": "3 saisons",
+        "badge": 3,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/1UzED7WZJgzEIeVz1xiuZ1529nb.jpg"
+      }
+    ]
+  },
+  {
+    "id": "v4k7ptch",
+    "filename": "ArchiveList_2026-11-25.pdf",
+    "date": "2026-11-25T16:56:41.400Z",
+    "count": 29,
+    "series": 7,
+    "films": 22,
+    "items": [
+      {
+        "type": "serie",
+        "title": "Below",
+        "year": "2026",
+        "seasons": "Mini-série",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/fG6ODXfXVJbIrFxzQv9BhnTomPc.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "chair de poule",
+        "year": "1995",
+        "seasons": "1 saison",
+        "badge": 1,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8qFT3SEQo14hV1AyCcmQMnrAqzh.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Cobra Kai",
+        "year": "2018",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/kc4vdl5l2sjzJJRjIg8KUpU320c.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "The final problem",
+        "year": "2026",
+        "seasons": "Mini-série",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/944n6xbLP6UyEAJLYvRdBOtsbMe.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "The Mandalorian",
+        "year": "2019",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/s8lHYTNYM919rDFvMs33tOeMbYf.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Twisted Metal",
+        "year": "2023",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/zMwMClR9y7RBeVWMEmNn8LwUJHz.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Wenesday",
+        "year": "",
+        "seasons": "2 saisons",
+        "badge": 2,
+        "posterUrl": null
+      },
+      {
+        "type": "film",
+        "title": "Au poste",
+        "year": "2018",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/77yP5fJpODFrQ1WIK23sscz70Ur.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Chair de poule",
+        "year": "2015",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/mnlvnCoNVnb7aXvfqqZWwBEt2uK.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Downton Abbey II : Une nouvelle ère",
+        "year": "2022",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/teYMogDstTHWoKwCpiEC79Rz8tM.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Downtown abbey",
+        "year": "2025",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/vRlAjrDXCS1pbaW0Ba0fkRXVal9.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Hansel et Gretel",
+        "year": "2020",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/k8iagy0ONA9asDUJBVnkttSDz2x.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Fantomas",
+        "year": "1964",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/59I8CjwhPvYOhTlQDMRxVKdafw2.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Jo",
+        "year": "1971",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/oO916dKqqKIWcQjUnbWjEcLF47Y.jpg"
+      },
+      {
+        "type": "film",
+        "title": "L'aile ou la cuise",
+        "year": "1976",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": null
+      },
+      {
+        "type": "film",
+        "title": "L'avare",
+        "year": "1980",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/mwL2uf15AxzGaLAh91ZUS04weoK.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le magnifique",
+        "year": "1978",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/wDeIF1yKI8KvgqCNV6zHdY1cyyI.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le reveil de la momie",
+        "year": "2026",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/f77yGBGOjainowvlGHU70CCQrjV.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le gendarme à new York",
+        "year": "1965",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/1p0OftpJ4Bdk5TCkxaZ37XQjGH9.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le gendarme en balade",
+        "year": "1970",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8vyd7FSnU1LOb1CpLI20KnZZjJX.jpg"
+      },
+      {
+        "type": "film",
+        "title": "LE grand restaurant",
+        "year": "1966",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/gTr2HfSlRpKf4KtJYyIQwNLADGm.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Marie stuart reine d'ecosse",
+        "year": "2018",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/fhrMkNhPZLlggWwWaOtj7awUI9k.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Oscar",
+        "year": "1967",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/imsP4Vl1UpsLf27DPxX1atIubBB.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Retour à Silent Hill",
+        "year": "2026",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/A0eYqBMVdcM6RLpDpLZuKMLpdKS.jpg"
+      },
+      {
+        "type": "film",
+        "title": "La première Purge",
+        "year": "2018",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/er8aMOEndXZ9MoPmVRHeZ63wPPb.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Stéphanie",
+        "year": "2017",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8H4zWxkF2GgWgIyfcrBnrVYYK7G.jpg"
+      },
+      {
+        "type": "film",
+        "title": "The man from nowhere",
+        "year": "2010",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/i95qDOJMd4L8sijH5gDyEbIK5bI.jpg"
+      },
+      {
+        "type": "film",
+        "title": "VHS 85",
+        "year": "2023",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/aM3wnZTKEuPLDwxuMWcHDibOkiw.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Whistle",
+        "year": "2025",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/jovDlv8PovRC42gDzKcYSEpgcJz.jpg"
+      }
+    ]
+  },
+  {
+    "id": "dw0hfpgi",
+    "filename": "ArchiveList_2026-11-25.pdf",
+    "date": "2026-11-25T17:02:37.819Z",
+    "count": 29,
+    "series": 7,
+    "films": 22,
+    "items": [
+      {
+        "type": "serie",
+        "title": "Below",
+        "year": "2026",
+        "seasons": "Mini-série",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/fG6ODXfXVJbIrFxzQv9BhnTomPc.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Chair de poule",
+        "year": "2023",
+        "seasons": "1 saison",
+        "badge": 1,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/k9ena2MZCi2IxKjtbe00zDqffe8.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Cobra Kai",
+        "year": "2018",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/kc4vdl5l2sjzJJRjIg8KUpU320c.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Le Problème final",
+        "year": "2026",
+        "seasons": "Mini-série",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/944n6xbLP6UyEAJLYvRdBOtsbMe.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "The Mandalorian",
+        "year": "2019",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/s8lHYTNYM919rDFvMs33tOeMbYf.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Twisted Metal",
+        "year": "2023",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/zMwMClR9y7RBeVWMEmNn8LwUJHz.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Mercredi",
+        "year": "2022",
+        "seasons": "2 saisons",
+        "badge": 2,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/1UzED7WZJgzEIeVz1xiuZ1529nb.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Au poste !",
+        "year": "2018",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/77yP5fJpODFrQ1WIK23sscz70Ur.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Chair de poule - Le Film",
+        "year": "2015",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/mnlvnCoNVnb7aXvfqqZWwBEt2uK.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Downton Abbey II : Une nouvelle ère",
+        "year": "2022",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/teYMogDstTHWoKwCpiEC79Rz8tM.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Downton Abbey",
+        "year": "2019",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/vRlAjrDXCS1pbaW0Ba0fkRXVal9.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Hansel et Gretel",
+        "year": "1988",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/k8iagy0ONA9asDUJBVnkttSDz2x.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Fantômas",
+        "year": "1964",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/59I8CjwhPvYOhTlQDMRxVKdafw2.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Jo",
+        "year": "1971",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/oO916dKqqKIWcQjUnbWjEcLF47Y.jpg"
+      },
+      {
+        "type": "film",
+        "title": "L'aile ou la cuise",
+        "year": "1976",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": null
+      },
+      {
+        "type": "film",
+        "title": "L'Avare",
+        "year": "1980",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/mwL2uf15AxzGaLAh91ZUS04weoK.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le Magnifique",
+        "year": "1978",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/wDeIF1yKI8KvgqCNV6zHdY1cyyI.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le Réveil de la Momie",
+        "year": "2026",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/f77yGBGOjainowvlGHU70CCQrjV.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le Gendarme à New-York",
+        "year": "1965",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/1p0OftpJ4Bdk5TCkxaZ37XQjGH9.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le Gendarme en balade",
+        "year": "1970",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8vyd7FSnU1LOb1CpLI20KnZZjJX.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le Grand Restaurant",
+        "year": "1966",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/gTr2HfSlRpKf4KtJYyIQwNLADGm.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Marie Stuart, reine d'Écosse",
+        "year": "2018",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/fhrMkNhPZLlggWwWaOtj7awUI9k.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Oscar",
+        "year": "1967",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/imsP4Vl1UpsLf27DPxX1atIubBB.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Retour à Silent Hill",
+        "year": "2026",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/A0eYqBMVdcM6RLpDpLZuKMLpdKS.jpg"
+      },
+      {
+        "type": "film",
+        "title": "American Nightmare 4 : Les origines",
+        "year": "2018",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/er8aMOEndXZ9MoPmVRHeZ63wPPb.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Stephanie",
+        "year": "2017",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8H4zWxkF2GgWgIyfcrBnrVYYK7G.jpg"
+      },
+      {
+        "type": "film",
+        "title": "The Man From Nowhere",
+        "year": "2010",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/i95qDOJMd4L8sijH5gDyEbIK5bI.jpg"
+      },
+      {
+        "type": "film",
+        "title": "V/H/S/85",
+        "year": "2023",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/aM3wnZTKEuPLDwxuMWcHDibOkiw.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Whistle",
+        "year": "2025",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/jovDlv8PovRC42gDzKcYSEpgcJz.jpg"
+      }
+    ]
+  },
+  {
+    "id": "ytsn4ipa",
+    "filename": "ArchiveList_2026-11-25.pdf",
+    "date": "2026-11-25T18:22:18.138Z",
+    "count": 29,
+    "series": 7,
+    "films": 22,
+    "items": [
+      {
+        "type": "serie",
+        "title": "Below",
+        "year": "2026",
+        "seasons": "1 saison",
+        "badge": 1,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/fG6ODXfXVJbIrFxzQv9BhnTomPc.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Chair de poule",
+        "year": "2023",
+        "seasons": "1 saison",
+        "badge": 1,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/k9ena2MZCi2IxKjtbe00zDqffe8.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Cobra Kai",
+        "year": "2018",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/kc4vdl5l2sjzJJRjIg8KUpU320c.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Le Problème final",
+        "year": "2026",
+        "seasons": "Mini-série",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/944n6xbLP6UyEAJLYvRdBOtsbMe.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "The Mandalorian",
+        "year": "2019",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/s8lHYTNYM919rDFvMs33tOeMbYf.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Twisted Metal",
+        "year": "2023",
+        "seasons": "Intégrale",
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/zMwMClR9y7RBeVWMEmNn8LwUJHz.jpg"
+      },
+      {
+        "type": "serie",
+        "title": "Mercredi",
+        "year": "2022",
+        "seasons": "2 saisons",
+        "badge": 2,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/1UzED7WZJgzEIeVz1xiuZ1529nb.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Au poste !",
+        "year": "2018",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/77yP5fJpODFrQ1WIK23sscz70Ur.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Chair de poule - Le Film",
+        "year": "2015",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/mnlvnCoNVnb7aXvfqqZWwBEt2uK.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Downton Abbey II : Une nouvelle ère",
+        "year": "2022",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/teYMogDstTHWoKwCpiEC79Rz8tM.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Downton Abbey III : Le Grand Final",
+        "year": "2025",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/AdOSEyOEsONZbxFZCA5yKmtn8Ct.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Gretel & Hansel",
+        "year": "2020",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/mBBBXseq4k4dI63k06XIrsc02j8.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Fantômas",
+        "year": "1964",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/59I8CjwhPvYOhTlQDMRxVKdafw2.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Jo",
+        "year": "1971",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/oO916dKqqKIWcQjUnbWjEcLF47Y.jpg"
+      },
+      {
+        "type": "film",
+        "title": "L'Aile ou la Cuisse",
+        "year": "1976",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/bPiy54eS2243YKp6l5u73UOL226.jpg"
+      },
+      {
+        "type": "film",
+        "title": "L'Avare",
+        "year": "1980",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/mwL2uf15AxzGaLAh91ZUS04weoK.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le Magnifique",
+        "year": "1978",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/wDeIF1yKI8KvgqCNV6zHdY1cyyI.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le Réveil de la Momie",
+        "year": "2026",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/f77yGBGOjainowvlGHU70CCQrjV.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le Gendarme à New-York",
+        "year": "1965",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/1p0OftpJ4Bdk5TCkxaZ37XQjGH9.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le Gendarme en balade",
+        "year": "1970",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8vyd7FSnU1LOb1CpLI20KnZZjJX.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le Grand Restaurant",
+        "year": "1966",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/gTr2HfSlRpKf4KtJYyIQwNLADGm.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Marie Stuart, reine d'Écosse",
+        "year": "2018",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/fhrMkNhPZLlggWwWaOtj7awUI9k.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Oscar",
+        "year": "1967",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/imsP4Vl1UpsLf27DPxX1atIubBB.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Retour à Silent Hill",
+        "year": "2026",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/A0eYqBMVdcM6RLpDpLZuKMLpdKS.jpg"
+      },
+      {
+        "type": "film",
+        "title": "American Nightmare 4 : Les origines",
+        "year": "2018",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/er8aMOEndXZ9MoPmVRHeZ63wPPb.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Stephanie",
+        "year": "2017",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/8H4zWxkF2GgWgIyfcrBnrVYYK7G.jpg"
+      },
+      {
+        "type": "film",
+        "title": "The Man From Nowhere",
+        "year": "2010",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/i95qDOJMd4L8sijH5gDyEbIK5bI.jpg"
+      },
+      {
+        "type": "film",
+        "title": "V/H/S/85",
+        "year": "2023",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/aM3wnZTKEuPLDwxuMWcHDibOkiw.jpg"
+      },
+      {
+        "type": "film",
+        "title": "Le Sifflet",
+        "year": "2026",
+        "seasons": null,
+        "badge": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/d3U7rzj3ReOjpxNBd2n09WAxSLH.jpg"
+      }
+    ]
+  }
+]
